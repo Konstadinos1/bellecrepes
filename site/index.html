@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BelleCrêpes Laval — Crêpes roulées, gaufres de Liège & sucre brûlé au chalumeau | Robert-Bourassa</title>
+  <meta name="description" content="BelleCrêpes à Laval : crêpes roulées à la japonaise 40 cm, gaufres de Liège au sucre perlé et finition crème brûlée torchée au chalumeau, en direct. 5600 Boul. Robert-Bourassa, à l'intérieur de Bellepros. Livraison tardive 20h–1h.">
+  <meta name="keywords" content="crêpes Laval, gaufres de Liège Laval, crème brûlée crêpe, dessert tard Laval, BelleCrêpes, Robert-Bourassa, livraison dessert Laval, Japanese crepe Quebec">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#14090F">
+  <meta name="geo.region" content="CA-QC">
+  <meta name="geo.placename" content="Laval, Québec">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="BelleCrêpes">
+  <meta property="og:title" content="BelleCrêpes Laval — Crêpes roulées & sucre brûlé torché en direct">
+  <meta property="og:description" content="Le dessert qui fait du bruit : crêpes 40 cm roulées à la main, gaufres de Liège caramélisées, coquille de crème brûlée craquelée au chalumeau sous tes yeux. 5600 Boul. Robert-Bourassa, Laval.">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:locale:alternate" content="en_CA">
+  <meta property="og:url" content="https://bellecrepes.ca/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BelleCrêpes Laval — Crêpes roulées & sucre brûlé torché en direct">
+  <meta name="twitter:description" content="Crêpes japonaises 40 cm, gaufres de Liège, coquille brûlée au chalumeau. À l'intérieur de Bellepros, 5600 Boul. Robert-Bourassa, Laval.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            night:  '#14090F',
+            plum:   '#2B1420',
+            plum2:  '#3A1D2C',
+            caramel:'#C9862B',
+            amber:  '#E8A54B',
+            cream:  '#F6EBD9',
+            muted:  '#A78F7B'
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            head:    ['Oswald', 'sans-serif'],
+            body:    ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root { --caramel:#C9862B; --amber:#E8A54B; --night:#14090F; }
+    html { background: #14090F; }
+    body { font-family: 'Inter', sans-serif; }
+    .font-display { letter-spacing: 0.01em; }
+    .glow-torch {
+      background: radial-gradient(ellipse 60% 45% at 50% 108%,
+        rgba(232,165,75,0.38) 0%, rgba(201,134,43,0.16) 45%, transparent 75%);
+    }
+    .sugar-grain {
+      background-image: radial-gradient(rgba(246,235,217,0.055) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    .marquee-track { display: flex; width: max-content; animation: marquee 26s linear infinite; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .card-lift { transition: transform .25s ease, border-color .25s ease; }
+    .card-lift:hover { transform: translateY(-4px); border-color: #C9862B; }
+    .lang-btn.active { background:#C9862B; color:#14090F; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .marquee-track { animation: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+
+  <!-- SCHEMA 1 : Restaurant + Menu (aucune coordonnée/téléphone fabriqué — voir CANON.md §12) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "BelleCrêpes",
+    "alternateName": "La Belle Sucrée",
+    "description": "Crêperie japonaise et gaufres de Liège à Laval : crêpes roulées 40 cm, finition crème brûlée torchée au chalumeau en direct, livraison tardive.",
+    "url": "https://bellecrepes.ca/",
+    "servesCuisine": ["Crêpes", "Desserts", "Gaufres de Liège", "Japanese street food", "Crêperie"],
+    "priceRange": "$",
+    "currenciesAccepted": "CAD",
+    "paymentAccepted": "Cash, Credit Card, Debit",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5600 Boul. Robert-Bourassa (à l'intérieur de Bellepros)",
+      "addressLocality": "Laval",
+      "addressRegion": "QC",
+      "postalCode": "H7V 0B3",
+      "addressCountry": "CA"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "11:00",
+      "closes": "01:00"
+    }],
+    "acceptsReservations": "False",
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Menu BelleCrêpes",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Crêpes roulées 40 cm",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Crème Brûlée Torché", "description": "Crème pâtissière à la gousse de vanille, sucre fin brûlé au chalumeau sous vos yeux. Coquille qui craque.", "offers": { "@type": "Offer", "price": "9.95", "priceCurrency": "CAD" } },
+            { "@type": "MenuItem", "name": "Nutella-Framboise", "description": "Nutella généreux, framboises fraîches, couche croquante.", "offers": { "@type": "Offer", "price": "8.95", "priceCurrency": "CAD" } },
+            { "@type": "MenuItem", "name": "Fraise Cheesecake", "description": "Fraises fraîches, éclats de gâteau au fromage, coulis de fraise.", "offers": { "@type": "Offer", "price": "9.45", "priceCurrency": "CAD" } },
+            { "@type": "MenuItem", "name": "Banane Speculoos", "description": "Bananes caramélisées, beurre de speculoos, éclats de cookie.", "offers": { "@type": "Offer", "price": "9.45", "priceCurrency": "CAD" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Gaufres de Liège",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Gaufre Classique Sucre Perlé", "description": "Pâte briochée au beurre, perles de sucre caramélisées à la cuisson.", "offers": { "@type": "Offer", "price": "6.95", "priceCurrency": "CAD" } },
+            { "@type": "MenuItem", "name": "Gaufre Chocolat-Noisette", "description": "Gaufre de Liège, Nutella fondu, noisettes grillées.", "offers": { "@type": "Offer", "price": "8.45", "priceCurrency": "CAD" } },
+            { "@type": "MenuItem", "name": "Gaufre Brûlée Fraise", "description": "Crème pâtissière vanille, fraises, sucre brûlé au chalumeau.", "offers": { "@type": "Offer", "price": "9.45", "priceCurrency": "CAD" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Boissons dessert",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Milkshake vanille, fraise ou chocolat", "offers": { "@type": "Offer", "price": "6.95", "priceCurrency": "CAD" } },
+            { "@type": "MenuItem", "name": "Limonade pétillante aux fruits", "offers": { "@type": "Offer", "price": "5.45", "priceCurrency": "CAD" } }
+          ]
+        }
+      ]
+    }
+  }
+  </script>
+
+  <!-- SCHEMA 2 : FAQPage (doit refléter la FAQ visible ci-dessous) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Où se trouve BelleCrêpes à Laval?",
+        "acceptedAnswer": { "@type": "Answer", "text": "BelleCrêpes est situé au 5600 Boul. Robert-Bourassa, Laval (Québec), à l'intérieur du restaurant Bellepros, près de l'autoroute 440. Comptoir dessert à droite de la caisse." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels sont les horaires de BelleCrêpes?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Le comptoir dessert est ouvert de 11h à 21h pour le service en magasin. Les soirs, la livraison de desserts continue de 20h à 1h (jusqu'à 1h30 le vendredi et samedi) via Uber Eats, DoorDash et Skip." }
+      },
+      {
+        "@type": "Question",
+        "name": "Qu'est-ce qu'une crêpe roulée à la japonaise?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Une crêpe de 40 cm à la pâte fine et souple (reposée 12 heures), étalée au rozell sur plaque de fonte, roulée en cône tenu à la main et garnie de crèmes, fruits et garnitures croquantes. Notre version signature reçoit une coquille de crème brûlée caramélisée au chalumeau en direct." }
+      },
+      {
+        "@type": "Question",
+        "name": "Est-ce que BelleCrêpes livre?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Oui — en soirée, de 20h à 1h, sur Uber Eats, DoorDash et Skip dans un rayon de Laval. Au lancement, les liens de commande seront annoncés ici et sur nos réseaux sociaux." }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien coûte une crêpe chez BelleCrêpes?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Les crêpes roulées coûtent entre 8,95 $ et 9,95 $ avant taxes, les gaufres de Liège de 6,95 $ à 9,45 $ et les boissons dessert de 5,45 $ à 6,95 $. Tous les prix sont en CAD." }
+      },
+      {
+        "@type": "Question",
+        "name": "Avez-vous des options sans fruits à coque ou des allergènes affichés?",
+        "acceptedAnswer": { "@type": "Answer", "text": "La gaufre classique au sucre perlé ne contient pas de fruits à coque. La cuisine est partagée avec le restaurant hôte : demandez la fiche allergènes au comptoir avant de commander." }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-night text-cream antialiased">
+
+  <!-- ============ NAV ============ -->
+  <nav id="mainNav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-transparent">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <span class="font-display text-2xl tracking-wide text-cream">Belle<span class="text-amber">Crêpes</span></span>
+        <span class="hidden sm:inline text-[10px] font-head tracking-[0.25em] text-muted uppercase mt-1">La Belle Sucrée</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 font-head text-sm tracking-widest uppercase">
+        <a href="#menu"    class="hover:text-amber transition-colors" data-fr="Menu"    data-en="Menu">Menu</a>
+        <a href="#rituel"  class="hover:text-amber transition-colors" data-fr="Le rituel" data-en="The ritual">Le rituel</a>
+        <a href="#trouver" class="hover:text-amber transition-colors" data-fr="Nous trouver" data-en="Find us">Nous trouver</a>
+        <a href="#faq"     class="hover:text-amber transition-colors" data-fr="FAQ"     data-en="FAQ">FAQ</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="flex rounded-full border border-plum2 overflow-hidden text-xs font-head tracking-wider">
+          <button id="btnFr" class="lang-btn active px-3 py-1.5" onclick="setLang('fr')">FR</button>
+          <button id="btnEn" class="lang-btn px-3 py-1.5 text-muted" onclick="setLang('en')">EN</button>
+        </div>
+        <button id="burger" class="md:hidden p-2 -mr-2" aria-label="Menu" onclick="toggleBurger()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-plum border-t border-plum2 px-5 py-4 space-y-3 font-head uppercase tracking-widest text-sm">
+      <a href="#menu"    class="block py-1" onclick="toggleBurger()">Menu</a>
+      <a href="#rituel"  class="block py-1" onclick="toggleBurger()">Le rituel</a>
+      <a href="#trouver" class="block py-1" onclick="toggleBurger()">Nous trouver</a>
+      <a href="#faq"     class="block py-1" onclick="toggleBurger()">FAQ</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header id="top" class="relative min-h-[92vh] flex items-center sugar-grain overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-plum via-night to-night"></div>
+    <div class="absolute inset-x-0 bottom-0 h-2/3 glow-torch"></div>
+    <div class="relative max-w-6xl mx-auto px-5 pt-28 pb-20 w-full">
+      <div class="reveal">
+        <p class="font-head tracking-[0.3em] text-caramel uppercase text-xs sm:text-sm mb-5">
+          <span data-fr="Laval · Québec · Dessert de nuit" data-en="Laval · Quebec · Late-night dessert">Laval · Québec · Dessert de nuit</span>
+        </p>
+        <h1 class="font-display text-5xl sm:text-7xl lg:text-8xl leading-[0.95] uppercase">
+          <span data-fr="Le dessert qui" data-en="The dessert that">Le dessert qui</span><br>
+          <span class="text-amber" data-fr="fait du bruit." data-en="makes noise.">fait du bruit.</span>
+        </h1>
+        <p class="mt-7 max-w-xl text-base sm:text-lg text-cream/80 leading-relaxed" data-fr="Crêpes roulées à la japonaise de 40 cm, gaufres de Liège caramélisées au sucre perlé — et la coquille de crème brûlée qu'on craque au chalumeau, en direct devant toi. Crack. À l'intérieur de Bellepros, 5600 Robert-Bourassa."
+           data-en="40 cm Japanese-style rolled crêpes, pearl-sugar caramelized Liège waffles — and the crème brûlée shell we crack with a live blowtorch, right in front of you. Crack. Inside Bellepros, 5600 Robert-Bourassa.">
+          Crêpes roulées à la japonaise de 40 cm, gaufres de Liège caramélisées au sucre perlé — et la coquille de crème brûlée qu'on craque au chalumeau, en direct devant toi. Crack. À l'intérieur de Bellepros, 5600 Robert-Bourassa.
+        </p>
+        <div class="mt-9 flex flex-wrap items-center gap-4">
+          <a href="#menu" class="px-7 py-3.5 bg-amber hover:bg-caramel text-night font-head font-semibold uppercase tracking-widest text-sm rounded-full transition-colors" data-fr="Voir le menu" data-en="See the menu">Voir le menu</a>
+          <div class="flex items-center gap-2 text-sm text-muted font-head tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-amber animate-pulse"></span>
+            <span data-fr="Bientôt : Uber Eats · DoorDash · Skip" data-en="Coming soon: Uber Eats · DoorDash · Skip">Bientôt : Uber Eats · DoorDash · Skip</span>
+          </div>
+        </div>
+        <div class="mt-12 grid grid-cols-3 gap-4 max-w-md">
+          <div class="border-l-2 border-caramel/50 pl-3">
+            <p class="font-display text-2xl sm:text-3xl text-amber">40cm</p>
+            <p class="text-xs text-muted mt-1" data-fr="de crêpe roulée" data-en="of rolled crêpe">de crêpe roulée</p>
+          </div>
+          <div class="border-l-2 border-caramel/50 pl-3">
+            <p class="font-display text-2xl sm:text-3xl text-amber">20h–1h</p>
+            <p class="text-xs text-muted mt-1" data-fr="livraison tardive" data-en="late-night delivery">livraison tardive</p>
+          </div>
+          <div class="border-l-2 border-caramel/50 pl-3">
+            <p class="font-display text-2xl sm:text-3xl text-amber">12h</p>
+            <p class="text-xs text-muted mt-1" data-fr="de repos de pâte" data-en="of batter rest">de repos de pâte</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="bg-caramel text-night py-2.5 overflow-hidden border-y-4 border-night">
+    <div class="marquee-track font-display uppercase text-sm sm:text-base whitespace-nowrap">
+      <span class="px-6">Crêpe brûlée torché au chalumeau 🔥</span><span class="px-6">Gaufres de Liège au sucre perlé</span><span class="px-6">Crêpes roulées 40 cm</span><span class="px-6">Livraison tardive 20h–1h</span>
+      <span class="px-6">Crêpe brûlée torché au chalumeau 🔥</span><span class="px-6">Gaufres de Liège au sucre perlé</span><span class="px-6">Crêpes roulées 40 cm</span><span class="px-6">Livraison tardive 20h–1h</span>
+    </div>
+  </div>
+
+  <!-- ============ MENU ============ -->
+  <section id="menu" class="py-20 sm:py-28 relative">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="reveal mb-14">
+        <p class="font-head tracking-[0.3em] text-caramel uppercase text-xs mb-3" data-fr="Le menu" data-en="The menu">Le menu</p>
+        <h2 class="font-display text-4xl sm:text-6xl uppercase leading-none" data-fr="Roule. Garnis. <span class='text-amber'>Brûle.</span>" data-en="Roll. Fill. <span class='text-amber'>Torch.</span>">Roule. Garnis. <span class="text-amber">Brûle.</span></h2>
+        <p class="mt-4 text-muted max-w-2xl text-sm sm:text-base" data-fr="Prix en magasin, avant taxes. Sur les apps de livraison, les prix sont majorés d'environ 20 % pour couvrir les commissions — comme partout."
+           data-en="In-store prices, before taxes. On delivery apps, prices run about 20% higher to cover commissions — like everywhere.">
+          Prix en magasin, avant taxes. Sur les apps de livraison, les prix sont majorés d'environ 20&nbsp;% pour couvrir les commissions — comme partout.
+        </p>
+      </div>
+
+      <!-- Crêpes -->
+      <div class="reveal mb-14">
+        <h3 class="font-head text-xl uppercase tracking-[0.2em] text-amber border-b border-plum2 pb-3 mb-6 flex justify-between items-baseline">
+          <span data-fr="Crêpes roulées · 40 cm" data-en="Rolled crêpes · 40 cm">Crêpes roulées · 40 cm</span>
+          <span class="text-[10px] text-muted tracking-widest" data-fr="pâte reposée 12h" data-en="12h rested batter">pâte reposée 12h</span>
+        </h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="card-lift bg-plum border border-plum2 rounded-2xl p-6 relative overflow-hidden">
+            <span class="absolute top-4 right-4 bg-amber text-night text-[10px] font-head font-bold uppercase tracking-widest px-2.5 py-1 rounded-full" data-fr="Signature" data-en="Signature">Signature</span>
+            <div class="flex justify-between gap-4">
+              <h4 class="font-head font-semibold text-lg" data-fr="Crème Brûlée Torché" data-en="Torched Crème Brûlée">Crème Brûlée Torché</h4>
+              <p class="font-display text-xl text-amber whitespace-nowrap">9,95&nbsp;$</p>
+            </div>
+            <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="Notre crème pâtissière vanille, sucre fin brûlé au chalumeau devant toi. La coquille craque. ASMR garanti." data-en="Our vanilla bean custard, fine sugar torched in front of you. The shell cracks. Guaranteed ASMR.">Notre crème pâtissière vanille, sucre fin brûlé au chalumeau devant toi. La coquille craque. ASMR garanti.</p>
+          </div>
+          <div class="card-lift bg-plum border border-plum2 rounded-2xl p-6">
+            <div class="flex justify-between gap-4">
+              <h4 class="font-head font-semibold text-lg" data-fr="Nutella-Framboise" data-en="Nutella Raspberry">Nutella-Framboise</h4>
+              <p class="font-display text-xl text-amber whitespace-nowrap">8,95&nbsp;$</p>
+            </div>
+            <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="Nutella généreux, framboises fraîches, couche croquante. Le classique qui ne rate jamais." data-en="Generous Nutella, fresh raspberries, crunch layer. The classic that never misses.">Nutella généreux, framboises fraîches, couche croquante. Le classique qui ne rate jamais.</p>
+          </div>
+          <div class="card-lift bg-plum border border-plum2 rounded-2xl p-6">
+            <div class="flex justify-between gap-4">
+              <h4 class="font-head font-semibold text-lg" data-fr="Fraise Cheesecake" data-en="Strawberry Cheesecake">Fraise Cheesecake</h4>
+              <p class="font-display text-xl text-amber whitespace-nowrap">9,45&nbsp;$</p>
+            </div>
+            <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="Fraises fraîches, éclats de gâteau au fromage, coulis de fraise maison." data-en="Fresh strawberries, cheesecake bites, house strawberry coulis.">Fraises fraîches, éclats de gâteau au fromage, coulis de fraise maison.</p>
+          </div>
+          <div class="card-lift bg-plum border border-plum2 rounded-2xl p-6">
+            <div class="flex justify-between gap-4">
+              <h4 class="font-head font-semibold text-lg" data-fr="Banane Speculoos" data-en="Caramelized Banana Speculoos">Banane Speculoos</h4>
+              <p class="font-display text-xl text-amber whitespace-nowrap">9,45&nbsp;$</p>
+            </div>
+            <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="Bananes caramélisées à la plaque, beurre de speculoos, éclats de cookie." data-en="Griddle-caramelized bananas, speculoos butter, cookie crumble.">Bananes caramélisées à la plaque, beurre de speculoos, éclats de cookie.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gaufres -->
+      <div class="reveal mb-14">
+        <h3 class="font-head text-xl uppercase tracking-[0.2em] text-amber border-b border-plum2 pb-3 mb-6 flex justify-between items-baseline">
+          <span data-fr="Gaufres de Liège" data-en="Liège Waffles">Gaufres de Liège</span>
+          <span class="text-[10px] text-muted tracking-widest" data-fr="sucre perlé caramélisé" data-en="caramelized pearl sugar">sucre perlé caramélisé</span>
+        </h3>
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="card-lift bg-plum border border-plum2 rounded-2xl p-6">
+            <div class="flex justify-between gap-3">
+              <h4 class="font-head font-semibold" data-fr="Classique Sucre Perlé" data-en="Classic Pearl Sugar">Classique Sucre Perlé</h4>
+              <p class="font-display text-xl text-amber whitespace-nowrap">6,95&nbsp;$</p>
+            </div>
+            <p class="mt-2 text-sm text-muted" data-fr="Pâte briochée beurrée, perles de sucre fondu. Simple. Parfaite." data-en="Buttery brioche dough, melted pearl sugar. Simple. Perfect.">Pâte briochée beurrée, perles de sucre fondu. Simple. Parfaite.</p>
+          </div>
+          <div class="card-lift bg-plum border border-plum2 rounded-2xl p-6">
+            <div class="flex justify-between gap-3">
+              <h4 class="font-head font-semibold" data-fr="Chocolat-Noisette" data-en="Chocolate Hazelnut">Chocolat-Noisette</h4>
+              <p class="font-display text-xl text-amber whitespace-nowrap">8,45&nbsp;$</p>
+            </div>
+            <p class="mt-2 text-sm text-muted" data-fr="Nutella fondu, noisettes grillées concassées." data-en="Melted Nutella, crushed toasted hazelnuts.">Nutella fondu, noisettes grillées concassées.</p>
+          </div>
+          <div class="card-lift bg-plum border border-plum2 rounded-2xl p-6">
+            <div class="flex justify-between gap-3">
+              <h4 class="font-head font-semibold" data-fr="Brûlée Fraise" data-en="Torched Brûlée Strawberry">Brûlée Fraise</h4>
+              <p class="font-display text-xl text-amber whitespace-nowrap">9,45&nbsp;$</p>
+            </div>
+            <p class="mt-2 text-sm text-muted" data-fr="Crème pâtissière, fraises, sucre brûlé au chalumeau." data-en="Pastry cream, strawberries, blowtorch-torched sugar.">Crème pâtissière, fraises, sucre brûlé au chalumeau.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boissons + extras -->
+      <div class="reveal grid lg:grid-cols-2 gap-4">
+        <div class="bg-plum border border-plum2 rounded-2xl p-6">
+          <h3 class="font-head text-lg uppercase tracking-[0.2em] text-amber mb-5" data-fr="Boissons dessert" data-en="Dessert drinks">Boissons dessert</h3>
+          <div class="flex justify-between items-baseline py-2 border-b border-plum2/60">
+            <span class="text-sm" data-fr="Milkshake — vanille · fraise · chocolat" data-en="Milkshake — vanilla · strawberry · chocolate">Milkshake — vanille · fraise · chocolat</span>
+            <span class="font-display text-lg text-amber">6,95&nbsp;$</span>
+          </div>
+          <div class="flex justify-between items-baseline py-2">
+            <span class="text-sm" data-fr="Limonade pétillante aux fruits" data-en="Sparkling fruit lemonade">Limonade pétillante aux fruits</span>
+            <span class="font-display text-lg text-amber">5,45&nbsp;$</span>
+          </div>
+        </div>
+        <div class="bg-plum border border-plum2 rounded-2xl p-6">
+          <h3 class="font-head text-lg uppercase tracking-[0.2em] text-amber mb-5" data-fr="Extras" data-en="Extras">Extras</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 text-sm">
+            <div class="flex justify-between py-1"><span data-fr="Trempette supplémentaire" data-en="Extra dip">Trempette supplémentaire</span><span class="text-amber font-head">0,75&nbsp;$</span></div>
+            <div class="flex justify-between py-1"><span data-fr="Fruits frais" data-en="Fresh fruit">Fruits frais</span><span class="text-amber font-head">1,25&nbsp;$</span></div>
+            <div class="flex justify-between py-1"><span data-fr="Couche croquante" data-en="Crunch layer">Couche croquante</span><span class="text-amber font-head">0,75&nbsp;$</span></div>
+            <div class="flex justify-between py-1"><span data-fr="Coupe de trempette" data-en="Extra dip cup">Coupe de trempette</span><span class="text-amber font-head">1,00&nbsp;$</span></div>
+            <div class="flex justify-between py-1"><span data-fr="Boule de crème glacée" data-en="Ice cream scoop">Boule de crème glacée</span><span class="text-amber font-head">2,25&nbsp;$</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="reveal mt-6 text-xs text-muted/80" data-fr="Allergènes : notre cuisine est partagée avec le restaurant hôte (gluten, produits laitiers, œufs, noix présents). Demande la fiche allergènes au comptoir." data-en="Allergens: our kitchen is shared with the host restaurant (gluten, dairy, eggs, nuts present). Ask for the allergen sheet at the counter.">Allergènes : notre cuisine est partagée avec le restaurant hôte (gluten, produits laitiers, œufs, noix présents). Demande la fiche allergènes au comptoir.</p>
+    </div>
+  </section>
+
+  <!-- ============ RITUEL ============ -->
+  <section id="rituel" class="py-20 sm:py-28 bg-plum relative overflow-hidden">
+    <div class="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-night to-transparent"></div>
+    <div class="max-w-6xl mx-auto px-5 relative">
+      <div class="reveal mb-14 text-center">
+        <p class="font-head tracking-[0.3em] text-caramel uppercase text-xs mb-3" data-fr="L'expérience" data-en="The experience">L'expérience</p>
+        <h2 class="font-display text-4xl sm:text-6xl uppercase" data-fr="Le rituel du <span class='text-amber'>crack</span>" data-en="The <span class='text-amber'>crack</span> ritual">Le rituel du <span class="text-amber">crack</span></h2>
+        <p class="mt-4 text-muted max-w-xl mx-auto text-sm sm:text-base" data-fr="90 secondes chrono entre la pâte et la première cuillère. Quatre gestes, zéro shortcut." data-en="90 seconds flat between batter and first spoonful. Four moves, zero shortcuts.">90 secondes chrono entre la pâte et la première cuillère. Quatre gestes, zéro shortcut.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="reveal bg-night border border-plum2 rounded-2xl p-6">
+          <p class="font-display text-4xl text-plum2">01</p>
+          <h3 class="font-head font-semibold uppercase tracking-wider mt-3" data-fr="La pâte repose" data-en="The batter rests">La pâte repose</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="12 heures au froid. Farine de pâtisserie + fécule : souple, jamais déchirée, roulage parfait." data-en="12 hours in the cold. Pastry flour + cornstarch: supple, never torn, perfect roll.">12 heures au froid. Farine de pâtisserie + fécule : souple, jamais déchirée, roulage parfait.</p>
+        </div>
+        <div class="reveal bg-night border border-plum2 rounded-2xl p-6">
+          <p class="font-display text-4xl text-plum2">02</p>
+          <h3 class="font-head font-semibold uppercase tracking-wider mt-3" data-fr="Le geste du rozell" data-en="The rozell move">Le geste du rozell</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="Étalée en T sur fonte à 196 °C. 75 à 90 secondes d'un côté, 15 de l'autre. Fini, doré, souple." data-en="Spread in a T on 196°C cast iron. 75–90 seconds one side, 15 the other. Done, golden, supple.">Étalée en T sur fonte à 196&nbsp;°C. 75 à 90 secondes d'un côté, 15 de l'autre. Fini, doré, souple.</p>
+        </div>
+        <div class="reveal bg-night border border-plum2 rounded-2xl p-6">
+          <p class="font-display text-4xl text-plum2">03</p>
+          <h3 class="font-head font-semibold uppercase tracking-wider mt-3" data-fr="Le cône" data-en="The cone">Le cône</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="Roulée serrée dans son manchon, crème au fond, fruits, croquant. Tiens-le droit, c'est un art." data-en="Rolled tight in its sleeve, cream at the bottom, fruit, crunch. Hold it upright — it's an art.">Roulée serrée dans son manchon, crème au fond, fruits, croquant. Tiens-le droit, c'est un art.</p>
+        </div>
+        <div class="reveal bg-night border-2 border-amber/60 rounded-2xl p-6 relative">
+          <div class="absolute -top-3 right-4 bg-amber text-night text-[10px] font-head font-bold uppercase tracking-widest px-2.5 py-1 rounded-full">🔥 Live</div>
+          <p class="font-display text-4xl text-amber">04</p>
+          <h3 class="font-head font-semibold uppercase tracking-wider mt-3" data-fr="Le sucre brûlé" data-en="The burnt sugar">Le sucre brûlé</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-fr="25 à 35 secondes de flamme en balayage. La coquille d'ambre se forme… puis tu tapes. Crack." data-en="25–35 seconds of sweeping flame. The amber shell forms… then you tap. Crack.">25 à 35 secondes de flamme en balayage. La coquille d'ambre se forme… puis tu tapes. Crack.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TROUVER ============ -->
+  <section id="trouver" class="py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-10 items-start">
+      <div class="reveal">
+        <p class="font-head tracking-[0.3em] text-caramel uppercase text-xs mb-3" data-fr="Nous trouver" data-en="Find us">Nous trouver</p>
+        <h2 class="font-display text-4xl sm:text-5xl uppercase leading-none" data-fr="Dans Bellepros,<br>comptoir dessert." data-en="Inside Bellepros,<br>dessert counter.">Dans Bellepros,<br>comptoir dessert.</h2>
+        <div class="mt-7 space-y-4 text-sm sm:text-base">
+          <p class="flex gap-3"><span class="text-amber font-head uppercase text-xs mt-1 w-20 shrink-0" data-fr="Adresse" data-en="Address">Adresse</span>
+            <span>5600 Boul. Robert-Bourassa, Laval, QC H7V 0B3<br><span class="text-muted text-sm" data-fr="À l'intérieur du restaurant Bellepros, près de l'autoroute 440." data-en="Inside the Bellepros restaurant, near Highway 440.">À l'intérieur du restaurant Bellepros, près de l'autoroute 440.</span></span></p>
+          <p class="flex gap-3"><span class="text-amber font-head uppercase text-xs mt-1 w-20 shrink-0" data-fr="Comptoir" data-en="Counter">Comptoir</span>
+            <span data-fr="Tous les jours · 11h – 21h" data-en="Every day · 11 AM – 9 PM">Tous les jours · 11h – 21h</span></p>
+          <p class="flex gap-3"><span class="text-amber font-head uppercase text-xs mt-1 w-20 shrink-0" data-fr="Livraison" data-en="Delivery">Livraison</span>
+            <span data-fr="Tous les soirs · 20h – 1h<br><span class='text-muted text-sm'>Ven–sam jusqu'à 1h30 · Uber Eats, DoorDash, Skip (au lancement)</span>" data-en="Every night · 8 PM – 1 AM<br><span class='text-muted text-sm'>Fri–Sat until 1:30 AM · Uber Eats, DoorDash, Skip (at launch)</span>">Tous les soirs · 20h – 1h<br><span class="text-muted text-sm">Ven–sam jusqu'à 1h30 · Uber Eats, DoorDash, Skip (au lancement)</span></span></p>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="https://www.google.com/maps/search/?api=1&query=5600+Boulevard+Robert-Bourassa+Laval+QC" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-amber hover:bg-caramel text-night font-head font-semibold uppercase tracking-widest text-xs rounded-full transition-colors" data-fr="Ouvrir dans Maps" data-en="Open in Maps">Ouvrir dans Maps</a>
+          <a href="#menu" class="px-6 py-3 border border-plum2 hover:border-caramel font-head uppercase tracking-widest text-xs rounded-full transition-colors" data-fr="Voir le menu d'abord" data-en="See the menu first">Voir le menu d'abord</a>
+        </div>
+      </div>
+      <div class="reveal bg-plum border border-plum2 rounded-3xl p-8 sm:p-10">
+        <h3 class="font-head uppercase tracking-[0.2em] text-amber text-sm mb-6" data-fr="Quartier / Neighborhood" data-en="Quartier / Neighborhood">Quartier / Neighborhood</h3>
+        <p class="text-sm text-muted leading-relaxed" data-fr="On dessert le plateau Saint-Martin, Chomedey, Vimont, Auteuil, Duvernay et Pont-Viau — et tout le monde qui sort de Bellepros avec un duo et une envie de sucre." data-en="We serve the Saint-Martin plateau, Chomedey, Vimont, Auteuil, Duvernay and Pont-Viau — plus everyone walking out of Bellepros with a combo and a sweet tooth.">
+          On dessert le plateau Saint-Martin, Chomedey, Vimont, Auteuil, Duvernay et Pont-Viau — et tout le monde qui sort de Bellepros avec un duo et une envie de sucre.
+        </p>
+        <div class="mt-8 space-y-3">
+          <div class="flex items-center justify-between bg-night rounded-xl px-5 py-4 border border-plum2">
+            <span class="font-head uppercase tracking-wider text-sm" data-fr="🎯 Après 22h" data-en="🎯 After 10 PM">🎯 Après 22h</span>
+            <span class="text-xs text-muted" data-fr="Le seul dessert chaud de Laval à cette heure" data-en="Laval's only hot dessert at this hour">Le seul dessert chaud de Laval à cette heure</span>
+          </div>
+          <div class="flex items-center justify-between bg-night rounded-xl px-5 py-4 border border-plum2">
+            <span class="font-head uppercase tracking-wider text-sm" data-fr="🚗 Sur place" data-en="🚗 Dine-in">🚗 Sur place</span>
+            <span class="text-xs text-muted" data-fr="Plaque stationnement du plaza" data-en="Plaza parking lot">Plaque stationnement du plaza</span>
+          </div>
+          <div class="flex items-center justify-between bg-night rounded-xl px-5 py-4 border border-plum2">
+            <span class="font-head uppercase tracking-wider text-sm" data-fr="📱 UGC" data-en="📱 UGC">📱 UGC</span>
+            <span class="text-xs text-muted">#SugarCrack — <span data-fr="tagge-nous, la flamme est filmable" data-en="tag us, the flame is filmable">tagge-nous, la flamme est filmable</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="py-20 sm:py-28 bg-plum">
+    <div class="max-w-3xl mx-auto px-5">
+      <div class="reveal mb-12 text-center">
+        <p class="font-head tracking-[0.3em] text-caramel uppercase text-xs mb-3" data-fr="Questions fréquentes" data-en="Frequently asked">Questions fréquentes</p>
+        <h2 class="font-display text-4xl sm:text-5xl uppercase">FAQ</h2>
+      </div>
+      <div class="space-y-3" id="faqList">
+        <details class="reveal group bg-night border border-plum2 rounded-2xl open:border-caramel/50 transition-colors">
+          <summary class="flex justify-between items-center gap-4 cursor-pointer list-none p-5 font-head font-semibold">
+            <span data-fr="Où se trouve BelleCrêpes?" data-en="Where is BelleCrêpes?">Où se trouve BelleCrêpes?</span>
+            <span class="text-amber text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="px-5 pb-5 text-sm text-muted leading-relaxed" data-fr="Au 5600 Boul. Robert-Bourassa, Laval (Québec), à l'intérieur du restaurant Bellepros, près de l'autoroute 440. Le comptoir dessert est à droite de la caisse." data-en="At 5600 Boul. Robert-Bourassa, Laval, Quebec, inside the Bellepros restaurant, near Highway 440. The dessert counter is to the right of the cash.">Au 5600 Boul. Robert-Bourassa, Laval (Québec), à l'intérieur du restaurant Bellepros, près de l'autoroute 440. Le comptoir dessert est à droite de la caisse.</p>
+        </details>
+        <details class="reveal group bg-night border border-plum2 rounded-2xl open:border-caramel/50 transition-colors">
+          <summary class="flex justify-between items-center gap-4 cursor-pointer list-none p-5 font-head font-semibold">
+            <span data-fr="Quels sont vos horaires?" data-en="What are your hours?">Quels sont vos horaires?</span>
+            <span class="text-amber text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="px-5 pb-5 text-sm text-muted leading-relaxed" data-fr="Comptoir : tous les jours de 11h à 21h. Livraison tardive : tous les soirs de 20h à 1h, jusqu'à 1h30 vendredi et samedi, via Uber Eats, DoorDash et Skip." data-en="Counter: every day 11 AM–9 PM. Late-night delivery: nightly 8 PM–1 AM, until 1:30 AM Friday–Saturday, via Uber Eats, DoorDash and Skip.">Comptoir : tous les jours de 11h à 21h. Livraison tardive : tous les soirs de 20h à 1h, jusqu'à 1h30 vendredi et samedi, via Uber Eats, DoorDash et Skip.</p>
+        </details>
+        <details class="reveal group bg-night border border-plum2 rounded-2xl open:border-caramel/50 transition-colors">
+          <summary class="flex justify-between items-center gap-4 cursor-pointer list-none p-5 font-head font-semibold">
+            <span data-fr="C'est quoi une crêpe roulée à la japonaise?" data-en="What is a Japanese-style rolled crêpe?">C'est quoi une crêpe roulée à la japonaise?</span>
+            <span class="text-amber text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="px-5 pb-5 text-sm text-muted leading-relaxed" data-fr="Une crêpe de 40 cm, pâte fine reposée 12 heures, étalée au rozell sur plaque de fonte, roulée en cône tenu à la main et garnie de crèmes, fruits et croquants. Notre signature : la coquille de crème brûlée torched au chalumeau en direct." data-en="A 40 cm crêpe made from 12-hour rested thin batter, spread with a rozell on cast iron, rolled into a handheld cone and filled with creams, fruit and crunch. Our signature: the crème brûlée shell torched live with a blowtorch.">Une crêpe de 40 cm, pâte fine reposée 12 heures, étalée au rozell sur plaque de fonte, roulée en cône tenu à la main et garnie de crèmes, fruits et croquants. Notre signature : la coquille de crème brûlée torched au chalumeau en direct.</p>
+        </details>
+        <details class="reveal group bg-night border border-plum2 rounded-2xl open:border-caramel/50 transition-colors">
+          <summary class="flex justify-between items-center gap-4 cursor-pointer list-none p-5 font-head font-semibold">
+            <span data-fr="Est-ce que vous livrez?" data-en="Do you deliver?">Est-ce que vous livrez?</span>
+            <span class="text-amber text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="px-5 pb-5 text-sm text-muted leading-relaxed" data-fr="Oui — en soirée, de 20h à 1h, sur Uber Eats, DoorDash et Skip, dans un rayon de Laval. Les liens de commande seront activés au lancement : surveille cette page." data-en="Yes — evenings, 8 PM to 1 AM, on Uber Eats, DoorDash and Skip, within Laval. Order links go live at launch: watch this page.">Oui — en soirée, de 20h à 1h, sur Uber Eats, DoorDash et Skip, dans un rayon de Laval. Les liens de commande seront activés au lancement : surveille cette page.</p>
+        </details>
+        <details class="reveal group bg-night border border-plum2 rounded-2xl open:border-caramel/50 transition-colors">
+          <summary class="flex justify-between items-center gap-4 cursor-pointer list-none p-5 font-head font-semibold">
+            <span data-fr="Combien ça coûte?" data-en="How much does it cost?">Combien ça coûte?</span>
+            <span class="text-amber text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="px-5 pb-5 text-sm text-muted leading-relaxed" data-fr="Crêpes roulées : 8,95 $ à 9,95 $. Gaufres de Liège : 6,95 $ à 9,45 $. Boissons : 5,45 $ à 6,95 $. Avant taxes, en magasin. Sur les apps, les prix sont majorés d'environ 20 %." data-en="Rolled crêpes: $8.95–$9.95. Liège waffles: $6.95–$9.45. Drinks: $5.45–$6.95. Before tax, in store. On apps, prices run ~20% higher.">Crêpes roulées : 8,95&nbsp;$ à 9,95&nbsp;$. Gaufres de Liège : 6,95&nbsp;$ à 9,45&nbsp;$. Boissons : 5,45&nbsp;$ à 6,95&nbsp;$. Avant taxes, en magasin. Sur les apps, les prix sont majorés d'environ 20&nbsp;%.</p>
+        </details>
+        <details class="reveal group bg-night border border-plum2 rounded-2xl open:border-caramel/50 transition-colors">
+          <summary class="flex justify-between items-center gap-4 cursor-pointer list-none p-5 font-head font-semibold">
+            <span data-fr="Allergènes et options?" data-en="Allergens and options?">Allergènes et options?</span>
+            <span class="text-amber text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="px-5 pb-5 text-sm text-muted leading-relaxed" data-fr="La gaufre classique au sucre perlé ne contient pas de fruits à coque. La cuisine est partagée avec le restaurant hôte : gluten, produits laitiers, œufs et noix sont présents. Demande la fiche allergènes au comptoir." data-en="The classic pearl-sugar waffle contains no tree nuts. The kitchen is shared with the host restaurant: gluten, dairy, eggs and nuts are present. Ask for the allergen sheet at the counter.">La gaufre classique au sucre perlé ne contient pas de fruits à coque. La cuisine est partagée avec le restaurant hôte : gluten, produits laitiers, œufs et noix sont présents. Demande la fiche allergènes au comptoir.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="border-t border-plum2 py-12">
+    <div class="max-w-6xl mx-auto px-5 grid sm:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="font-display text-2xl">Belle<span class="text-amber">Crêpes</span></p>
+        <p class="mt-2 text-xs text-muted leading-relaxed" data-fr="Marque indépendante de La Belle Sucrée Inc., exploitée à l'intérieur de Bellepros — 5600 Boul. Robert-Bourassa, Laval (Québec)." data-en="An independent brand of La Belle Sucrée Inc., operating inside Bellepros — 5600 Boul. Robert-Bourassa, Laval, Quebec.">Marque indépendante de La Belle Sucrée Inc., exploitée à l'intérieur de Bellepros — 5600 Boul. Robert-Bourassa, Laval (Québec).</p>
+      </div>
+      <div>
+        <p class="font-head uppercase tracking-widest text-xs text-amber mb-3" data-fr="Navigation" data-en="Navigation">Navigation</p>
+        <ul class="space-y-1.5 text-muted">
+          <li><a href="#menu" class="hover:text-cream transition-colors">Menu</a></li>
+          <li><a href="#rituel" class="hover:text-cream transition-colors" data-fr="Le rituel" data-en="The ritual">Le rituel</a></li>
+          <li><a href="#trouver" class="hover:text-cream transition-colors" data-fr="Nous trouver" data-en="Find us">Nous trouver</a></li>
+          <li><a href="#faq" class="hover:text-cream transition-colors">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-head uppercase tracking-widest text-xs text-amber mb-3" data-fr="Suivre" data-en="Follow">Suivre</p>
+        <p class="text-muted text-xs leading-relaxed" data-fr="Réseaux sociaux au lancement. La flamme, le crack et les gaufres — en direct." data-en="Socials at launch. The flame, the crack and the waffles — live.">Réseaux sociaux au lancement. La flamme, le crack et les gaufres — en direct.</p>
+        <p class="mt-4 text-[11px] text-muted/70">© 2026 La Belle Sucrée Inc.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ---- Langue : FR défaut, EN toggle, localStorage ---- */
+    function applyLang(lang) {
+      document.documentElement.lang = lang;
+      var els = document.querySelectorAll('[data-fr]');
+      for (var i = 0; i < els.length; i++) {
+        var val = els[i].getAttribute('data-' + lang);
+        if (val !== null) { els[i].innerHTML = val; }
+      }
+      document.getElementById('btnFr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+      document.getElementById('btnEn').classList.toggle('text-muted', lang !== 'en');
+      try { localStorage.setItem('bellecrepes-lang', lang); } catch (e) {}
+    }
+    function setLang(lang) { applyLang(lang); }
+    (function initLang() {
+      var saved = null;
+      try { saved = localStorage.getItem('bellecrepes-lang'); } catch (e) {}
+      if (saved === 'en') { applyLang('en'); }
+    })();
+
+    /* ---- Nav shadow au scroll ---- */
+    var nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 24) {
+        nav.classList.add('bg-night/95', 'backdrop-blur', 'border-plum2');
+      } else {
+        nav.classList.remove('bg-night/95', 'backdrop-blur', 'border-plum2');
+      }
+    }, { passive: true });
+
+    /* ---- Burger ---- */
+    function toggleBurger() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    /* ---- Reveal au scroll ---- */
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach(function (el) { io.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('in'); });
+    }
+  </script>
+</body>
+</html>

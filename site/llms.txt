@@ -1,0 +1,52 @@
+# BelleCrêpes (La Belle Sucrée Inc.)
+
+> BelleCrêpes est une crêperie dessert à Laval, Québec : crêpes roulées à la japonaise de 40 cm,
+> gaufres de Liège au sucre perlé caramélisé et spécialité signature — la coquille de crème
+> brûlée caramélisée au chalumeau en direct devant le client ("The Sugar Crack").
+> Marque indépendante exploitée à l'intérieur du restaurant Bellepros.
+
+## Essentiel / Essentials
+
+- Nom : BelleCrêpes (entité légale : La Belle Sucrée Inc.)
+- Adresse : 5600 Boul. Robert-Bourassa (à l'intérieur de Bellepros), Laval, QC H7V 0B3, Canada
+- Quartiers desservis : Saint-Martin, Chomedey, Vimont, Auteuil, Duvernay, Pont-Viau
+- Comptoir en magasin : tous les jours, 11h à 21h
+- Livraison tardive : tous les soirs 20h à 1h (ven-sam jusqu'à 1h30) via Uber Eats, DoorDash et Skip
+- Prix : crêpes 8,95 $ à 9,95 $ CAD ; gaufres 6,95 $ à 9,45 $ ; boissons 5,45 $ à 6,95 $ ; avant taxes
+- Langues : Français et Anglais (bilingue, marché du Québec)
+- Réservations : non (comptoir rapide / takeout / livraison)
+
+## Menu (résumé)
+
+### Crêpes roulées 40 cm (pâte reposée 12 h, farine de pâtisserie + fécule)
+- Crème Brûlée Torché — 9,95 $ : crème pâtissière vanille, sucre brûlé au chalumeau en direct (signature)
+- Nutella-Framboise — 8,95 $ : Nutella, framboises fraîches, couche croquante
+- Fraise Cheesecake — 9,45 $ : fraises fraîches, éclats de gâteau au fromage, coulis maison
+- Banane Speculoos — 9,45 $ : bananes caramélisées, beurre de speculoos, éclats de cookie
+
+### Gaufres de Liège (pâte briochée, sucre perlé caramélisé)
+- Classique Sucre Perlé — 6,95 $
+- Chocolat-Noisette — 8,45 $
+- Brûlée Fraise — 9,45 $ (crème pâtissière, fraises, sucre torche)
+
+### Boissons dessert
+- Milkshake vanille / fraise / chocolat — 6,95 $
+- Limonade pétillante aux fruits — 5,45 $
+
+### Extras
+- Trempette supplémentaire 0,75 $ · Fruits frais 1,25 $ · Couche croquante 0,75 $ ·
+  Coupe de trempette 1,00 $ · Boule de crème glacée 2,25 $
+
+## Différenciateurs
+
+- Finition crème brûlée torched au chalumeau en direct devant le client (théâtral, filmable)
+- Crêpe 40 cm roulée en cône tenu à la main — format japonais rare à Laval
+- Fenêtre de livraison tardive 20h–1h : quasiment le seul dessert chaud de Laval à cette heure
+- Prix unitaire sous 12 $, commande en 90 secondes
+
+## Commande / Contact
+
+- En magasin : comptoir BelleCrêpes dans Bellepros, 5600 Boul. Robert-Bourassa, Laval
+- Livraison : Uber Eats, DoorDash, Skip (liens activés au lancement)
+- Réseaux sociaux : annoncés au lancement
+- Note : adresse de l'hôte partagée ; code postal et téléphone vérifiés avant publication (voir CANON.md)
