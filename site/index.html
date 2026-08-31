@@ -22,6 +22,17 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BelleCrêpes Laval — Crêpes roulées & sucre brûlé torché en direct">
   <meta name="twitter:description" content="Crêpes japonaises 40 cm, gaufres de Liège, coquille brûlée au chalumeau. À l'intérieur de Bellepros, 5600 Boul. Robert-Bourassa, Laval.">
+  <meta property="og:image" content="https://bellecrepes.vercel.app/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Comptoir BelleCrêpes — rendu concept (illustration IA)">
+  <meta name="twitter:image" content="https://bellecrepes.vercel.app/assets/og-image.jpg">
+
+  <!-- Favicons / PWA : badge La Belle Crêpe -->
+  <link rel="icon" href="assets/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,6 +100,8 @@
     "alternateName": "La Belle Sucrée",
     "description": "Crêperie japonaise et gaufres de Liège à Laval : crêpes roulées 40 cm, finition crème brûlée torchée au chalumeau en direct, livraison tardive.",
     "url": "https://bellecrepes.ca/",
+    "image": "https://bellecrepes.vercel.app/assets/og-image.jpg",
+    "logo": "https://bellecrepes.vercel.app/assets/logo-512.png",
     "servesCuisine": ["Crêpes", "Desserts", "Gaufres de Liège", "Japanese street food", "Crêperie"],
     "priceRange": "$",
     "currenciesAccepted": "CAD",
@@ -191,12 +204,14 @@
   <nav id="mainNav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-transparent">
     <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
       <a href="#top" class="flex items-center gap-2">
+        <img src="assets/logo-bellecrepe-nav.png" alt="Logo La Belle Crêpe" width="36" height="36" class="w-9 h-9">
         <span class="font-display text-2xl tracking-wide text-cream">Belle<span class="text-amber">Crêpes</span></span>
         <span class="hidden sm:inline text-[10px] font-head tracking-[0.25em] text-muted uppercase mt-1">La Belle Sucrée</span>
       </a>
       <div class="hidden md:flex items-center gap-8 font-head text-sm tracking-widest uppercase">
         <a href="#menu"    class="hover:text-amber transition-colors" data-fr="Menu"    data-en="Menu">Menu</a>
         <a href="#rituel"  class="hover:text-amber transition-colors" data-fr="Le rituel" data-en="The ritual">Le rituel</a>
+        <a href="#debat"   class="hover:text-amber transition-colors" data-fr="Le débat" data-en="The debate">Le débat</a>
         <a href="#trouver" class="hover:text-amber transition-colors" data-fr="Nous trouver" data-en="Find us">Nous trouver</a>
         <a href="#faq"     class="hover:text-amber transition-colors" data-fr="FAQ"     data-en="FAQ">FAQ</a>
       </div>
@@ -213,6 +228,7 @@
     <div id="mobileMenu" class="hidden md:hidden bg-plum border-t border-plum2 px-5 py-4 space-y-3 font-head uppercase tracking-widest text-sm">
       <a href="#menu"    class="block py-1" onclick="toggleBurger()">Menu</a>
       <a href="#rituel"  class="block py-1" onclick="toggleBurger()">Le rituel</a>
+      <a href="#debat"   class="block py-1" onclick="toggleBurger()">Le débat</a>
       <a href="#trouver" class="block py-1" onclick="toggleBurger()">Nous trouver</a>
       <a href="#faq"     class="block py-1" onclick="toggleBurger()">FAQ</a>
     </div>
@@ -413,6 +429,71 @@
     </div>
   </section>
 
+  <!-- ============ DEBAT ============ -->
+  <section id="debat" class="py-20 sm:py-28 relative">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="reveal mb-12 text-center">
+        <p class="font-head tracking-[0.3em] text-caramel uppercase text-xs mb-3" data-fr="Le grand débat" data-en="The great debate">Le grand débat</p>
+        <h2 class="font-display text-4xl sm:text-6xl uppercase leading-none">
+          <span data-fr="La Belle Sucrée <span class='text-amber'>ou</span> La Belle Crêpe?" data-en="La Belle Sucrée <span class='text-amber'>or</span> La Belle Crêpe?">La Belle Sucrée <span class="text-amber">ou</span> La Belle Crêpe?</span>
+        </h2>
+        <p class="mt-4 text-muted max-w-2xl mx-auto text-sm sm:text-base" data-fr="Deux noms, un comptoir, une seule couronne. Deux badge candidates sont nés — et c'est toi qui départages. Vote : le gagnant devient le nom officiel au lancement."
+           data-en="Two names, one counter, a single crown. Two badge candidates were born — and you break the tie. Vote: the winner becomes the official name at launch.">
+          Deux noms, un comptoir, une seule couronne. Deux badge candidates sont nés — et c'est toi qui départages. Vote : le gagnant devient le nom officiel au lancement.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 items-stretch">
+        <!-- Candidate: La Belle Sucree -->
+        <div class="reveal card-lift bg-plum border border-plum2 rounded-3xl overflow-hidden flex flex-col" id="card-sucree">
+          <div class="relative bg-plum">
+            <img src="assets/card-bellesucree.jpg" alt="Badge candidat La Belle Sucrée" width="520" height="520" class="w-full aspect-square object-cover">
+            <span class="absolute top-4 left-4 bg-cream text-night text-[10px] font-head font-bold uppercase tracking-widest px-2.5 py-1 rounded-full">Candidate A</span>
+          </div>
+          <div class="p-6 sm:p-8 flex flex-col flex-1">
+            <h3 class="font-head font-semibold text-2xl">La Belle Sucrée</h3>
+            <p class="mt-1 text-sm text-caramel font-head uppercase tracking-wider" data-fr="« L'héritage » — la douceur avant tout" data-en="&ldquo;The heritage&rdquo; — sweetness first">« L'héritage » — la douceur avant tout</p>
+            <ul class="mt-5 space-y-2.5 text-sm text-muted leading-relaxed flex-1">
+              <li class="flex gap-2"><span class="text-amber">→</span><span data-fr="Le nom légal de l'entreprise : prêt pour la franchise dès le jour 1." data-en="The legal corporate name: franchise-ready from day one.">Le nom légal de l'entreprise : prêt pour la franchise dès le jour 1.</span></li>
+              <li class="flex gap-2"><span class="text-amber">→</span><span data-fr="Couvre tout le menu sucré — crêpes, gaufres, boissons." data-en="Covers the whole sweet menu — crêpes, waffles, drinks.">Couvre tout le menu sucré — crêpes, gaufres, boissons.</span></li>
+              <li class="flex gap-2"><span class="text-amber">→</span><span data-fr="Chaleureux, intemporel, très Québec." data-en="Warm, timeless, very Quebec.">Chaleureux, intemporel, très Québec.</span></li>
+            </ul>
+            <button onclick="voteFor('sucree')" id="btn-vote-sucree" class="mt-6 w-full px-6 py-3.5 bg-amber hover:bg-caramel text-night font-head font-semibold uppercase tracking-widest text-sm rounded-full transition-colors"
+              data-fr="Voter — La Belle Sucrée" data-en="Vote — La Belle Sucrée">Voter — La Belle Sucrée</button>
+          </div>
+        </div>
+
+        <!-- Candidate: La Belle Crepe -->
+        <div class="reveal card-lift bg-plum border border-plum2 rounded-3xl overflow-hidden flex flex-col" id="card-crepe">
+          <div class="relative bg-plum">
+            <img src="assets/card-bellecrepe.jpg" alt="Badge candidat La Belle Crêpe" width="520" height="520" class="w-full aspect-square object-cover">
+            <span class="absolute top-4 left-4 bg-amber text-night text-[10px] font-head font-bold uppercase tracking-widest px-2.5 py-1 rounded-full">Candidate B</span>
+          </div>
+          <div class="p-6 sm:p-8 flex flex-col flex-1">
+            <h3 class="font-head font-semibold text-2xl">La Belle Crêpe</h3>
+            <p class="mt-1 text-sm text-caramel font-head uppercase tracking-wider" data-fr="« La directe » — le produit dans le nom" data-en="&ldquo;The direct one&rdquo; — the product in the name">« La directe » — le produit dans le nom</p>
+            <ul class="mt-5 space-y-2.5 text-sm text-muted leading-relaxed flex-1">
+              <li class="flex gap-2"><span class="text-amber">→</span><span data-fr="On comprend ce que tu vends en une demi-seconde." data-en="People get what you sell in half a second.">On comprend ce que tu vends en une demi-seconde.</span></li>
+              <li class="flex gap-2"><span class="text-amber">→</span><span data-fr="Miroir de la marque BelleCrêpes : cohérence totale." data-en="Mirrors the BelleCrêpes brand: total coherence.">Miroir de la marque BelleCrêpes : cohérence totale.</span></li>
+              <li class="flex gap-2"><span class="text-amber">→</span><span data-fr="Facile à chercher, facile à dicter, facile à retenir." data-en="Easy to search, easy to say, easy to remember.">Facile à chercher, facile à dicter, facile à retenir.</span></li>
+            </ul>
+            <button onclick="voteFor('crepe')" id="btn-vote-crepe" class="mt-6 w-full px-6 py-3.5 border-2 border-amber hover:bg-amber hover:text-night text-amber font-head font-semibold uppercase tracking-widest text-sm rounded-full transition-colors"
+              data-fr="Voter — La Belle Crêpe" data-en="Vote — La Belle Crêpe">Voter — La Belle Crêpe</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vote recorded -->
+      <div class="reveal mt-8 bg-plum border border-caramel/50 rounded-2xl p-6 sm:p-8 text-center" id="vote-results" style="display:none">
+        <p class="font-head uppercase tracking-widest text-sm text-amber mb-2" data-fr="Ton vote est dans la boîte 🔒" data-en="Your vote is in the box 🔒">Ton vote est dans la boîte 🔒</p>
+        <p class="font-display text-2xl sm:text-3xl" id="vote-choice"></p>
+        <p class="mt-3 text-xs text-muted" data-fr="Le décompte global de tous les visiteurs sera publié au lancement. Un vote par appareil." data-en="The global tally from all visitors drops at launch. One vote per device.">Le décompte global de tous les visiteurs sera publié au lancement. Un vote par appareil.</p>
+      </div>
+
+      <p class="reveal mt-6 text-[11px] text-muted/70 text-center" data-fr="Badges et rendus de comptoir générés par IA — illustrations concept, pas des photos du vrai comptoir." data-en="Badges and counter renders AI-generated — concept illustrations, not photos of the actual counter.">Badges et rendus de comptoir générés par IA — illustrations concept, pas des photos du vrai comptoir.</p>
+    </div>
+  </section>
+
   <!-- ============ TROUVER ============ -->
   <section id="trouver" class="py-20 sm:py-28">
     <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-10 items-start">
@@ -521,6 +602,7 @@
         <ul class="space-y-1.5 text-muted">
           <li><a href="#menu" class="hover:text-cream transition-colors">Menu</a></li>
           <li><a href="#rituel" class="hover:text-cream transition-colors" data-fr="Le rituel" data-en="The ritual">Le rituel</a></li>
+          <li><a href="#debat" class="hover:text-cream transition-colors" data-fr="Le débat" data-en="The debate">Le débat</a></li>
           <li><a href="#trouver" class="hover:text-cream transition-colors" data-fr="Nous trouver" data-en="Find us">Nous trouver</a></li>
           <li><a href="#faq" class="hover:text-cream transition-colors">FAQ</a></li>
         </ul>
@@ -581,6 +663,33 @@
     } else {
       revealEls.forEach(function (el) { el.classList.add('in'); });
     }
+
+    /* ---- Vote : Le Grand Débat (localStorage, 1 vote/appareil; décompte global au lancement) ---- */
+    var VOTE_KEY = 'bellecrepes-vote';
+    var VOTE_NAMES = { sucree: 'La Belle Sucrée', crepe: 'La Belle Crêpe' };
+    function markVote(candidate) {
+      var card = document.getElementById(candidate === 'sucree' ? 'card-sucree' : 'card-crepe');
+      card.classList.add('ring-2', 'ring-amber');
+      ['btn-vote-sucree', 'btn-vote-crepe'].forEach(function (id) {
+        var b = document.getElementById(id);
+        b.classList.add('opacity-50', 'pointer-events-none');
+      });
+      document.getElementById('vote-choice').textContent = VOTE_NAMES[candidate];
+      document.getElementById('vote-results').style.display = 'block';
+    }
+    function voteFor(candidate) {
+      var existing = null;
+      try { existing = localStorage.getItem(VOTE_KEY); } catch (e) {}
+      if (!existing) {
+        try { localStorage.setItem(VOTE_KEY, candidate); } catch (e) {}
+        markVote(candidate);
+      }
+    }
+    (function initVote() {
+      var existing = null;
+      try { existing = localStorage.getItem(VOTE_KEY); } catch (e) {}
+      if (existing === 'sucree' || existing === 'crepe') { markVote(existing); }
+    })();
   </script>
 </body>
 </html>
