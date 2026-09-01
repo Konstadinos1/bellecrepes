@@ -50,3 +50,19 @@
 - Livraison : Uber Eats, DoorDash, Skip (liens activés au lancement)
 - Réseaux sociaux : annoncés au lancement
 - Note : adresse de l'hôte partagée ; code postal et téléphone vérifiés avant publication (voir CANON.md)
+
+## Le Grand Débat (nom de la marque)
+
+Deux noms candidates pour la marque : **La Belle Sucrée** (l'héritage, nom légal de
+l'entreprise) et **La Belle Crêpe** (le produit dans le nom, miroir de BelleCrêpes).
+Les visiteurs votent sur le site (section #debat) ; le gagnant devient le nom officiel
+au lancement. Les deux badges candidats existent et sont affichés sur le site.
+
+## Guides détaillés (blog)
+
+- /blog/meilleure-crepe-laval.html — meilleure crêpe à Laval : guide complet 2026
+- /blog/crepe-japonaise-quebec.html — la crêpe japonaise roulée expliquée (Harajuku → Laval)
+- /blog/gaufre-liege-laval.html — gaufre de Liège : sucre perlé, Liège vs Bruxelles
+- /blog/dessert-tard-laval.html — dessert ouvert tard à Laval (20h–1h)
+- /blog/creme-brulee-torchee-laval.html — la crème brûlée torched au chalumeau (#SugarCrack)
+- /blog/commande-groupee-dessert-laval.html — commandes groupées 6–40 parts (bureaux, équipes)

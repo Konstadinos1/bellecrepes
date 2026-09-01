@@ -14,12 +14,18 @@ ring-fenced dessert sub-brand inside Bellepros, 5600 Boul. Robert-Bourassa, Lava
 | `docs/04-SOPS-TRAINING.md` | 3-hour training protocol + opening/mid/closing SOPs + torch safety |
 | `docs/05-AGGREGATORS-PACKAGING.md` | Uber Eats / DoorDash / Skip menu build, promo strategy, packaging spec |
 | `docs/06-ROADMAP-UPSELL.md` | 4-week launch Gantt, gates G1–G4, cashier upsell scripts, #SugarCrack launch |
+| `docs/07-GBP-LAUNCH-KIT.md` | Google Business Profile: fields, photos, Q&A seeding, reviews engine, citations |
+| `docs/08-SOCIAL-LAUNCH-CALENDAR.md` | IG/TikTok 30-day launch calendar + Reel scripts + influencer outreach |
+| `docs/09-BRAND-PROMPT-PACK.md` | Reusable prompts (finance/legal/data/ops) + image-gen brand style block |
+| `docs/10-HUMAN-ONLY-CHECKLIST.md` | What no AI can do: signatures, tasting, relationships, the 48h action stack |
 
 ## Site stack
 - Zero-build: single `index.html`, Tailwind CDN, vanilla JS. Fonts: Anton/Oswald/Inter.
 - Bilingual: FR default, EN toggle persisted in localStorage (`data-fr`/`data-en` attributes).
 - AEO: Restaurant schema (3 sections, 9 items), FAQPage schema (6 Q) mirroring visible FAQ,
   llms.txt for AI engines, geo/phone intentionally omitted until verified (see CANON §12).
+- `/blog/` — 6 French AEO articles (Article+FAQPage schema), PWA manifest, 404 page.
+- "Le grand débat" section — La Belle Sucrée vs La Belle Crêpe badge vote (localStorage, 1/device).
 
 ## Deploy
 ```bash

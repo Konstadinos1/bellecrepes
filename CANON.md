@@ -122,12 +122,23 @@ G3 (W3): staff certified (3-h protocol) + soft-run 50 test orders.
 G4 (W4): public launch — soft open in-store Thu, apps live Fri, UGC #SugarCrack push Sat.
 Kill/slow signals: <25 add-ons/day by day 14 → re-price + menu tweak; FC% >32% → supplier re-quote.
 
+## 10b. GROWTH SYSTEMS (added 2026-08-31)
+| Doc | Contents |
+|---|---|
+| docs/07-GBP-LAUNCH-KIT.md | Google Business Profile fields, photo plan, Q&A seeding, reviews engine, citation order |
+| docs/08-SOCIAL-LAUNCH-CALENDAR.md | IG/TikTok 30-day calendar, 4 shot-by-shot Reel scripts, influencer outreach |
+| docs/09-BRAND-PROMPT-PACK.md | Copy-paste prompts for finance/legal/data/ops + reusable brand style block for image gen |
+| docs/10-HUMAN-ONLY-CHECKLIST.md | The no-AI list: signatures, tasting, relationships, hands, money calls, 48h action stack |
+| site/blog/ | 6 FR AEO articles + index (Article+FAQPage schema each) — sitemap updated |
+
 ## 11. WEBSITE TECH CANON
 Stack: single-file HTML + Tailwind CDN + vanilla JS. Fonts: Anton (display) / Oswald (headings) / Inter (body).
 Palette: night #14090F · plum #2B1420 · caramel #C9862B · amber #E8A54B · cream #F6EBD9 · muted #A78F7B.
 Lang: FR default, EN toggle via data-fr/data-en + localStorage. Schema: Restaurant+Menu+FAQPage, NO fabricated geo/phone.
 Domain: bellecrepes.ca (intended) — patch sitemap/OG URLs with actual deploy URL at ship time.
 Deliver CTA state v1: "Commander bientôt — bientôt sur Uber Eats / DoorDash / Skip" (no fake order links).
+Additions 08-31: PWA manifest.json · 404.html · favicons from La Belle Crêpe badge · og:image = counter render ·
+nav logo = La Belle Crêpe badge cutout · blog engine live · #debat vote section (localStorage, 1/device).
 
 ## 12. OPEN VERIFICATION LIST (pre-public)
 [ ] Postal code of 5600 Boul. Robert-Bourassa (H7V 0B3 unverified)
