@@ -129,7 +129,17 @@ Kill/slow signals: <25 add-ons/day by day 14 → re-price + menu tweak; FC% >32%
 | docs/08-SOCIAL-LAUNCH-CALENDAR.md | IG/TikTok 30-day calendar, 4 shot-by-shot Reel scripts, influencer outreach |
 | docs/09-BRAND-PROMPT-PACK.md | Copy-paste prompts for finance/legal/data/ops + reusable brand style block for image gen |
 | docs/10-HUMAN-ONLY-CHECKLIST.md | The no-AI list: signatures, tasting, relationships, hands, money calls, 48h action stack |
+| docs/11-COMMS-KIT.md | G1 meeting email + 15-min script + objection handling, internal alignment email, launch announcements, review responses |
+| internal/G1-one-pager.html | Print-ready A4 one-pager for the franchisor meeting (the G1 ask, benefits, ring-fencing, 4-week plan) |
+| internal/station-cards-print.html | 4 laminate-ready A6 station cards: opening, build order, torch safety, closing |
 | site/blog/ | 6 FR AEO articles + index (Article+FAQPage schema each) — sitemap updated |
+
+### Known limitation — vote global tally
+The #debat vote records locally (1/device, localStorage) only. A live global tally needs a
+database backend: Vercel Edge Config API returned 403 on the current token (Hobby tier limits),
+Abacus counter API unreachable (403). Options when ready: (a) Supabase free tier (2 tables +
+2 RPC endpoints + /api function), or (b) Vercel Edge Config once account tier allows. Until
+then the site copy stays honest ("le décompte global sera publié au lancement").
 
 ## 11. WEBSITE TECH CANON
 Stack: single-file HTML + Tailwind CDN + vanilla JS. Fonts: Anton (display) / Oswald (headings) / Inter (body).
